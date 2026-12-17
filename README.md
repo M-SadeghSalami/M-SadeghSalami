@@ -1,56 +1,54 @@
-<img src="assets/banner.jpg" alt="M. Sadegh Salami: توسعه‌دهنده‌ی Full-Stack و هوش مصنوعی" width="100%">
+<img src="assets/banner.jpg" alt="M. Sadegh Salami: Full-Stack AI Developer" width="100%">
 
-**توسعه‌دهنده‌ی Full-Stack و هوش مصنوعی.** این کارها را انجام می‌دهم:
-- پلتفرم وب
-- ایجنت و بات هوش مصنوعی
-- سیستم پرسش‌وپاسخ روی اسناد (RAG)
-- اتصال مدل‌های زبانی به CRM و پیام‌رسان‌ها
+**Full-Stack AI Developer.** I build:
+- web platforms, backend and frontend
+- AI agents and bots
+- question answering over documents (RAG)
+- LLM integrations with CRMs and messengers, through APIs, webhooks and n8n
 
-پروژه‌ای و دورکاری کار می‌کنم، با زمان و قیمت مشخص و تحویل مرحله‌ای.
+I work remotely, project by project, with a fixed timeline and price, delivered in stages.
 
-*Full-stack & AI developer: web platforms, AI agents and bots, RAG over documents, and LLM integrations with CRMs and messengers via APIs, webhooks and n8n.*
+## Featured projects
 
-## پروژه‌های منتخب
-
-هر دو پروژه نسخه‌ی نمایشی آنلاین دارند که بدون نصب، در مرورگر امتحان می‌شود. هر دو تست خودکار، Docker و CI هم دارند.
+Both projects have a live demo that runs in the browser, with nothing to install. Both also come with automated tests, Docker images and CI.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/M-SadeghSalami/ai-sales-agent"><img src="https://raw.githubusercontent.com/M-SadeghSalami/ai-sales-agent/main/docs/screenshots/playground.png" alt="ایجنت فروش: گفت‌وگو و ابزارهای صدازده‌شده"></a>
+<a href="https://github.com/M-SadeghSalami/ai-sales-agent"><img src="https://raw.githubusercontent.com/M-SadeghSalami/ai-sales-agent/main/docs/screenshots/playground.png" alt="AI sales agent: a conversation and the tools the agent called"></a>
 
-### [ایجنت فروش و پشتیبانی، با پنل CRM](https://github.com/M-SadeghSalami/ai-sales-agent)
+### [AI sales & support agent with a CRM dashboard](https://github.com/M-SadeghSalami/ai-sales-agent)
 
-ایجنتی که در وب‌سایت، تلگرام و بله به مشتری‌های فروشگاه جواب می‌دهد و برای این کار از ابزار استفاده می‌کند:
-- محصول را جست‌وجو می‌کند.
-- سفارش را با تأیید شماره‌ی موبایل پیگیری می‌کند.
-- سرنخ فروش ثبت می‌کند.
-- در صورت نیاز، گفت‌وگو را به همکار می‌سپارد.
+An agent that answers an online shop's customers on the website, Telegram and Bale, and uses tools to:
+- search the product catalog
+- track an order after verifying the customer's phone number
+- capture sales leads
+- hand the conversation to a human teammate when needed
 
-همراه با:
-- پنل React: گفت‌وگوها با جزئیات هر ابزار، جواب همکار، کانبان سرنخ‌ها
-- مدل زبانی: Claude، هر مدل سازگار با OpenAI مثل Ollama، یا بدون مدل
-- رویدادها با امضای HMAC برای n8n فرستاده می‌شوند. یک workflow آماده هم هست که در CI داخل n8n واقعی امتحان می‌شود.
+It also includes:
+- a React dashboard: conversations with every tool call, teammate replies, and a leads kanban
+- a choice of model: Claude, any OpenAI-compatible model such as Ollama, or no model at all
+- HMAC-signed events for n8n, plus a ready-made workflow that CI tests inside a real n8n instance
 
-**[نسخه‌ی نمایشی](https://m-sadeghsalami.github.io/ai-sales-agent/)** · [کد](https://github.com/M-SadeghSalami/ai-sales-agent)
+**[Live demo](https://m-sadeghsalami.github.io/ai-sales-agent/)** · [Code](https://github.com/M-SadeghSalami/ai-sales-agent)
 
 `TypeScript` `React` `Fastify` `SQLite` `Claude API` `n8n` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/M-SadeghSalami/persian-rag-assistant"><img src="https://raw.githubusercontent.com/M-SadeghSalami/persian-rag-assistant/main/docs/screenshot.png" alt="دستیار پرسش‌وپاسخ روی اسناد فارسی"></a>
+<a href="https://github.com/M-SadeghSalami/persian-rag-assistant"><img src="https://raw.githubusercontent.com/M-SadeghSalami/persian-rag-assistant/main/docs/screenshot.png" alt="Document assistant answering a question with its sources"></a>
 
-### [دستیار پرسش‌وپاسخ روی اسناد فارسی (RAG)](https://github.com/M-SadeghSalami/persian-rag-assistant)
+### [Document Q&A assistant (RAG) with Persian support](https://github.com/M-SadeghSalami/persian-rag-assistant)
 
-اسناد سازمان بارگذاری می‌شوند و جواب هر سؤال با ذکر منبع، از روی همان اسناد ساخته می‌شود. دستیار از طریق وب، تلگرام و بله، و API در دسترس است.
+Upload an organization's documents, then ask questions: every answer is built from those documents and cites its sources. It works on the web, on Telegram and Bale, and through an API.
 
-- نرمال‌سازی متن فارسی و جست‌وجوی BM25 با SQLite FTS5، به‌علاوه‌ی جست‌وجوی ترکیبی
-- کیفیت جست‌وجو با ۲۷ سؤال برچسب‌خورده سنجیده شده است: hit@3 برابر 0.91 و MRR برابر 0.86
-- نسخه‌ی 1.0.0 با ایمیج Docker روی GHCR منتشر شده است. پروژه CodeQL و Dependabot هم دارد.
+- Persian-aware text normalization and BM25 search with SQLite FTS5, plus optional hybrid search
+- Retrieval quality measured on 27 labelled Persian questions: hit@3 0.91, MRR 0.86
+- Docker image published on GHCR; CodeQL and Dependabot enabled
 
-**[نسخه‌ی نمایشی](https://m-sadeghsalami.github.io/persian-rag-assistant/)** · [کد](https://github.com/M-SadeghSalami/persian-rag-assistant)
+**[Live demo](https://m-sadeghsalami.github.io/persian-rag-assistant/)** · [Code](https://github.com/M-SadeghSalami/persian-rag-assistant)
 
 `Python` `FastAPI` `SQLite FTS5` `Claude API` `Ollama` `Docker`
 
@@ -58,17 +56,17 @@
 </tr>
 </table>
 
-## کارهایی که انجام می‌دهم، و نمونه‌اش
+## What I do, and where to see it
 
-| کار | نمونه در همین صفحه |
+| Service | Example on this page |
 |---|---|
-| **پلتفرم تحت وب:** بک‌اند و فرانت‌اند | **[ایجنت فروش](https://github.com/M-SadeghSalami/ai-sales-agent):** API با Fastify و پنل CRM با React |
-| **ایجنت و بات هوش مصنوعی** | **[ایجنت فروش](https://github.com/M-SadeghSalami/ai-sales-agent):** ایجنت با ابزار، تحویل گفت‌وگو به همکار، ربات تلگرام و بله |
-| **پرسش‌وپاسخ روی اسناد (RAG)** | **[دستیار اسناد](https://github.com/M-SadeghSalami/persian-rag-assistant):** جواب با ارجاع به منبع، و ارزیابی کیفیت جست‌وجو با عدد |
-| **اتصال به CRM و پیام‌رسان‌ها، اتوماسیون با n8n** | **هر دو پروژه:** API و webhook، و workflowهای آماده‌ی n8n که در CI اجرا و امتحان می‌شوند |
-| **استقرار با Git، Docker و Linux** | **هر دو پروژه:** Docker و Compose، اجرای بدون root، CI در GitHub Actions. ایمیج آماده هم روی GHCR منتشر شده است. |
+| **Web platforms:** backend and frontend | **[Sales agent](https://github.com/M-SadeghSalami/ai-sales-agent):** a Fastify API and a React CRM dashboard |
+| **AI agents and bots** | **[Sales agent](https://github.com/M-SadeghSalami/ai-sales-agent):** an agent with tools, handoff to a human, Telegram and Bale bots |
+| **Question answering over documents (RAG)** | **[Document assistant](https://github.com/M-SadeghSalami/persian-rag-assistant):** answers that cite their sources, and retrieval quality measured with numbers |
+| **CRM and messenger integrations, n8n automation** | **Both projects:** APIs and webhooks, plus ready-made n8n workflows that run and are tested in CI |
+| **Deployment with Git, Docker and Linux** | **Both projects:** Docker and Compose, containers that run without root, CI on GitHub Actions, and images published on GHCR |
 
-## ابزارها
+## Tools
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
@@ -87,12 +85,12 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-## روش کار
+## How I work
 
-- **ابزار و تست:** با ابزارهای هوش مصنوعی کد می‌نویسم و هر بخش را پیش از تحویل تست می‌کنم.
-- **تحویل:** کار را مرحله‌به‌مرحله تحویل می‌دهم، با زمان و هزینه‌ی مشخص برای هر مرحله.
-- **همراه هر پروژه این‌ها را تحویل می‌دهم:**
-  - تست خودکار
-  - راه‌اندازی با Docker
-  - مستندات فارسی
-  - فهرست صادقانه‌ی کارهایی که هنوز انجام نشده یا محدودیت دارند
+- **Tools and testing:** I write code with AI tools and test every part before delivery.
+- **Delivery:** in stages, with a fixed time and cost for each stage.
+- **Every project ships with:**
+  - automated tests
+  - a Docker setup
+  - documentation
+  - an honest list of what is not done yet or has limits
