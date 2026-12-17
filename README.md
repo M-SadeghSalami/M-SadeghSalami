@@ -38,14 +38,14 @@ It also includes:
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/M-SadeghSalami/persian-rag-assistant"><img src="https://raw.githubusercontent.com/M-SadeghSalami/persian-rag-assistant/main/docs/screenshot.png" alt="Document assistant answering a question with its sources"></a>
+<a href="https://github.com/M-SadeghSalami/persian-rag-assistant"><img src="https://raw.githubusercontent.com/M-SadeghSalami/persian-rag-assistant/main/docs/screenshot.png" alt="Document assistant showing the passages that match a question, with their sources"></a>
 
 ### [Document Q&A assistant (RAG) with Persian support](https://github.com/M-SadeghSalami/persian-rag-assistant)
 
 Upload an organization's documents, then ask questions: every answer is built from those documents and cites its sources. It works on the web, on Telegram and Bale, and through an API.
 
 - Persian-aware text normalization and BM25 search with SQLite FTS5, plus optional hybrid search
-- Retrieval quality measured on 27 labelled Persian questions: hit@3 0.91, MRR 0.86
+- Retrieval quality measured on two labelled sets of 27 questions: English hit@3 1.00, MRR 0.93; Persian hit@3 0.91, MRR 0.86
 - Docker image published on GHCR; CodeQL and Dependabot enabled
 
 **[Live demo](https://m-sadeghsalami.github.io/persian-rag-assistant/)** · [Code](https://github.com/M-SadeghSalami/persian-rag-assistant)
